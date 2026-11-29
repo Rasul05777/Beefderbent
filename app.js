@@ -1,4 +1,4 @@
-import {categories,products} from './catalog-data.js?v=20261129';
+import {categories,products} from './catalog-data.js?v=20261129-2';
 const icons={search:'<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',user:'<circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3H4Z"/>',bag:'<path d="M5 7h14v15H5zM9 9V5a3 3 0 0 1 6 0v4"/>',pin:'<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',arrow:'<path d="M3 12h18m-6-6 6 6-6 6"/>',phone:'<path d="m6 3 4 5-3 3c2 4 3 5 7 7l3-3 5 4c-3 8-12 1-16-3S-2 5 6 3Z"/>'};
 Object.assign(icons, {
 meat:'<path d="M3 9c2-5 9-7 15-3 4 3 4 9 0 12-4 3-8 0-12 1-4 0-5-6-3-10Z"/><path d="M3 11v6c0 4 6 5 9 4 5 0 10-2 9-7"/><ellipse cx="13" cy="10" rx="4" ry="2.5"/>',
@@ -12,13 +12,13 @@ leaf:'<path d="M12 22V12M12 15C3 17 2 9 2 4c7-1 12 2 10 11ZM12 17c9 0 10-8 10-12
 fish:'<path d="M6 7c5-5 12-3 16 5-4 8-11 10-16 5l-5 3V4l5 3ZM8 6l2-4 4 2m-6 15 2 3 4-2M15 7c-2 3-2 7 0 10"/><circle cx="17" cy="10" r=".8"/>',
 cookie:'<path d="M20 12c-6 0-8-4-7-9A10 10 0 1 0 22 14l-2-2Z"/><circle cx="7" cy="10" r="1"/><circle cx="10" cy="17" r="1"/><circle cx="5" cy="15" r=".8"/><circle cx="15" cy="17" r=".8"/>'
 });
-const categoryIcons={'miaso-i-ptitsa':'meat',polufabrikaty:'meat','khleb-i-vypechka':'cookie','varene-i-med':'honey',syry:'cheese','sousy-masla-uksus':'drop','soki-i-vody':'cup','sakhar-sol-spetsii':'leaf','ryba-i-moreprodukty':'fish','pechene-i-sneki':'cookie','chai-i-kofe':'cup','ovoshchi-i-zelen':'leaf'};
+const categoryIcons={'miaso-i-ptitsa':'meat',polufabrikaty:'meat','khleb-i-vypechka':'cookie','varene-i-med':'honey','molochnye-produkty':'cheese','sousy-masla-uksus':'drop','soki-i-vody':'cup','sakhar-sol-spetsii':'leaf','ryba-i-moreprodukty':'fish','pechene-i-sneki':'cookie','chai-i-kofe':'cup','ovoshchi-i-zelen':'leaf'};
 const svg=(name)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name]||icons.arrow}</svg>`;
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const categoryURL=slug=>`catalog.html?category=${encodeURIComponent(slug)}`;
 const productURL=slug=>`product.html?product=${encodeURIComponent(slug)}`;
 const isCatalog=location.pathname.endsWith('catalog.html'),isProduct=location.pathname.endsWith('product.html');
-const categoryAliases={chai:'chai-i-kofe',kofe:'chai-i-kofe',griby:'ovoshchi-i-zelen','gazirovannye-napitki':'soki-i-vody'};
+const categoryAliases={syry:'molochnye-produkty','maslo-i-spredy':'sousy-masla-uksus',chai:'chai-i-kofe',kofe:'chai-i-kofe',griby:'ovoshchi-i-zelen','gazirovannye-napitki':'soki-i-vody'};
 const requestedCategory=new URLSearchParams(location.search).get('category');
 const selected=categories.find(c=>c.slug===(categoryAliases[requestedCategory]||requestedCategory));
 // The approved artwork is reused only for logo and photo fragments;

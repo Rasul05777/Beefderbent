@@ -23,12 +23,6 @@ export const categories = [
     "description": "Любимые сладкие дополнения к чаю и завтраку."
   },
   {
-    "slug": "syry",
-    "name": "Сыры",
-    "image": "assets/categories/cheese.webp",
-    "description": "Для завтрака, сырной тарелки и любимых рецептов."
-  },
-  {
     "slug": "sousy-masla-uksus",
     "name": "Соусы, масла, уксус",
     "image": "assets/reference/oil.jpg"
@@ -72,8 +66,9 @@ export const categories = [
   },
   {
     "slug": "molochnye-produkty",
-    "name": "Молочные продукты",
-    "image": "assets/cheese.jpg"
+    "name": "Молочные продукты и сыры",
+    "image": "assets/categories/cheese.webp",
+    "description": "Молоко, кисломолочные продукты и сыры для вашего стола."
   },
   {
     "slug": "chai-i-kofe",
@@ -82,24 +77,14 @@ export const categories = [
     "description": "Чай и кофе для бодрого утра и уютных перерывов."
   },
   {
-    "slug": "maslo-i-spredy",
-    "name": "Масло и спреды",
-    "image": "assets/reference/oil.jpg"
-  },
-  {
-    "slug": "kukhonnye-prinadlezhnosti-i-posuda",
-    "name": "Кухонные принадлежности и посуда",
-    "image": "assets/reference/spices.jpg"
-  },
-  {
     "slug": "krupy-i-kashi",
     "name": "Крупы и каши",
-    "image": "assets/reference/spices.jpg"
+    "image": "assets/categories/grains.webp"
   },
   {
     "slug": "konservy",
     "name": "Консервы",
-    "image": "assets/vegetables.jpg"
+    "image": "assets/categories/canned-food.webp"
   },
   {
     "slug": "konfety-i-shokolad",
@@ -114,7 +99,7 @@ export const categories = [
   {
     "slug": "iaitsa",
     "name": "Яйца",
-    "image": "assets/cheese.jpg"
+    "image": "assets/categories/eggs.webp"
   },
   {
     "slug": "gotovye-bliuda",
